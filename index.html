@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Slime name</title>
+    <meta name="description" content="A cool thing made with Glitch">
+    <link id="favicon" rel="icon" href="https://glitch.com/edit/favicon-app.ico" type="image/x-icon">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1>
+        Don't Die Mr. Slime
+      </h1>
+    </header>
+
+    <!-- Name Request Overlay -->
+    <div id="name-overlay" class="overlay">
+      <div class="overlay-content">
+        <h2>Name your slime!</h2>
+        <input type="text" id="name-input" placeholder="Enter name..." />
+        <button id="name-submit">Confirm</button>
+      </div>
+    </div>
+    <main>
+      <section class="pet-image-container">
+        <!-- Replace pet image with your own pet image -->
+        <img class="pet-image" src="images/idle1.png" >
+      </section>
+      <section class="dashboard">
+        <div><strong><span class="name">Mr. Slime</span></strong></div>
+        <div><strong><span class="weight">pounds</span> lbs</strong></div>
+        <div><strong><span class="happiness">happiness</span> heart sizes</strong></div>
+        <div class="button-container">
+          <button class="treat-button hover">
+            Treat
+          </button>
+          <button class="play-button">
+            Play
+          </button>
+          <button class="exercise-button hover">
+            Exercise
+          </button>
+        </div>
+      </section>
+    </main>
+    <script src="https://code.jquery.com/jquery-2.2.1.min.js"
+      integrity="sha256-gvQgAFzTH6trSrAWoH1iPo9Xc96QxSZ3feW6kem+O00="
+      crossorigin="anonymous"></script>
+  </body>
+</html>
